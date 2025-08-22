@@ -1,0 +1,37 @@
+.box-border{
+     box-shadow: 0 8px 16px royalblue;
+     padding: 50px 80px 50px 80px ;
+     margin:50px;
+     color: royalblue;
+}
+.box-border:hover{
+    transform: scale(1.1);
+    transition: transform 0.03 sec ease-in-out;
+}
+.box-border label{
+     margin-bottom: 5px;
+}
+.last{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.last a{
+      text-decoration: none;
+}
+/* Signup Page */
+.align p{
+    color: gray;
+}
+.align a{
+    padding-left: 20px;
+}
+.box-border1{
+     box-shadow: 0 8px 16px royalblue;
+     padding: 30px 80px 50px 80px ;
+     margin:20px;
+     color: royalblue;
+}
+.html,body{
+  overflow: hidden; /* disables both scroll and scrollbar */
+}
