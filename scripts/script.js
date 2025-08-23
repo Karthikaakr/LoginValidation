@@ -1,5 +1,6 @@
 
-function validatelogin() {
+function validatelogin(event) {
+    event.preventDefault();
     var username = document.getElementById("username").value;
     var password = document.getElementById("password").value;
 
@@ -9,7 +10,7 @@ function validatelogin() {
     if (username === validuser && password === validpass)
          {
            alert("Successfully Login") 
-           window.location.href="home.html";
+           window.location.href="Event.html";
         }
     else {
         alert("Invalid Username or Password")
